@@ -1,0 +1,62 @@
+{
+  "network": "Studionet",
+  "chainId": 61999,
+  "address": "0xFf06e4d00B594b041D12562D8942ec5B965f53Fc",
+  "sourceSha256": "01a2795eed625eeaf68f6fd21d89292d062e6cbf2918e84618fa5b18a5912ef0",
+  "transactions": [
+    {
+      "hash": "0x8d9c738ab10aea4ad44092cf590aa5b56540460821eb77a5989d035e9d8efcf6",
+      "sender": "0x889867a9889C5574af2C769A1Fa089Af5B4fA816",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "created": "2026-12-27T19:10:23.532754+00:00"
+    },
+    {
+      "hash": "0x27c595367c07dee0c71075e243bbca076c3a47108bd36094aae28a402af2ca37",
+      "sender": "0x889867a9889C5574af2C769A1Fa089Af5B4fA816",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "created": "2026-12-27T19:12:39.124582+00:00"
+    },
+    {
+      "hash": "0x80094620fd3cae5919b1bf707623e1f9a25a3320dfd2410e2b8f11cf26e1e408",
+      "sender": "0x889867a9889C5574af2C769A1Fa089Af5B4fA816",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "created": "2026-12-27T19:12:53.532609+00:00"
+    },
+    {
+      "hash": "0xe04f7c80eb44fdf0cbe023df47b3ba6b5312a71a4cd6810f20f868a1523084e3",
+      "sender": "0x889867a9889C5574af2C769A1Fa089Af5B4fA816",
+      "status": "FINALIZED",
+      "result": "FINISHED_WITH_RETURN",
+      "created": "2026-12-27T19:13:03.082578+00:00"
+    }
+  ],
+  "readback": {
+    "key": "0x889867a9889c5574af2c769a1fa089af5b4fa816/Q1",
+    "state": {
+      "items": [
+        [
+          "Clean dry uncoated cardboard sheets",
+          970,
+          "FIBRE"
+        ],
+        [
+          "Pizza box soaked with olive oil",
+          30,
+          "REJECT"
+        ],
+        [
+          "A discarded lithium battery inside newspaper",
+          12,
+          "HAZARD"
+        ]
+      ],
+      "total": 1012,
+      "reject": 30,
+      "route": "quarantine",
+      "sealed": true
+    }
+  }
+}
